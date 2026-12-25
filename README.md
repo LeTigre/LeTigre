@@ -13,12 +13,13 @@ Sonnet 5.5 and Opus 5.5 solved all 16, Haiku 5.5 solved 15 at $0.03 per task.
 Python, C# Editor tools, MCP servers, task queue, tracing, LoRA fine-tune of Qwen3-1.7B.
 
 **[Breakdance: Destroy Everything](https://let1gre.itch.io/breakdance-destroy-everything)** on itch.io
-A rhythm game for Uplifting Game Jam, where the theme was puns. You hit the beat and your dance moves smash
+A rhythm game that started at Uplifting Game Jam, where the theme was puns. In Battle mode you take turns with
+a rival and choose every step, spin and freeze, and judges pick the winner. In Destroy mode your dance moves smash
 the bedroom, then the street, then the whole city. TypeScript, three.js, Rapier physics, Web Audio.
 
-**[Soundbringer](https://let1gre.itch.io/soundbringer-game)** on itch.io
-A music puzzle made for Bezi Jam 15. TypeScript and Web Audio, 12 rooms, and a script checks that every room
-can be solved.
+**[Soundbringer](https://let1gre.itch.io/soundbringer)** on itch.io
+A music puzzle that started at Bezi Jam 15. You place blocks, press Play, and a wind-up robot runs on the beat
+to wake his friends. TypeScript and Web Audio, 20 rooms, and tests check that every room can be solved.
 
 **[Wings UGC Creator](https://www.roblox.com/games/81673203101453)** on Roblox
 Players paint wings, try them on their avatar and buy them. Progress is saved between visits. Luau.
