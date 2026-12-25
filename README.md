@@ -4,6 +4,8 @@ I make games in Unity, Roblox Studio and the browser, and I have taught game dev
 Lately I build AI agents that work inside a game project: they take a task in plain text, change the game,
 play it with a bot and check the result.
 
+Portfolio with gameplay clips: **[letigre.github.io](https://letigre.github.io)**
+
 ### Projects
 
 **[TDAgents](https://github.com/LeTigre/TDAgents)**
@@ -45,4 +47,4 @@ Git and GitHub Actions, Docker
 
 ### Contact
 
-itskovalenko@gmail.com · Cherkasy, Ukraine · remote
+[letigre.github.io](https://letigre.github.io) · itskovalenko@gmail.com · Cherkasy, Ukraine · remote
